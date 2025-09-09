@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Async</title>
+  </head>
+  <body>
+    <h1>Chai aur Code</h1>
+    <button id="stop">Stop</button>
+  </body>
+  <script>
+    const sayName = function () {
+      console.log("Vansh Rathor");
+    };
+
+    const mando = function () {
+      document.querySelector("h1").innerHTML = "Mandalorian ";
+    };
+    const highAlert = function () {
+      alert("heavy thunder strom in");
+    };
+    setTimeout(sayName, 2000);
+    // setTimeout(mando,7000)
+    // setTimeout(highAlert,4000)
+
+    // clear Timeout
+    const changeMe = setTimeout(mando, 5000);
+    document.querySelector("#stop").addEventListener("click", function () {
+      clearTimeout(changeMe);
+      console.log("ruk gaya bhyi");
+    });
+
+    //set Interval
+    const set_interval=setInterval(function () {
+      console.log("vansh", Date.now);
+    }, 1000);
+
+    // clear Interval
+    clearInterval(set_interval)
+  </script>
+</html>

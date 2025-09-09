@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Events in HTML</title>
+  </head>
+  <body style="background-color: #414141">
+    <h2>Amazing Images</h2>
+    <div>
+      <ul class="images">
+        <li>
+          <img
+            style="height: 200px"
+            id="car"
+            src="./wall poster/car.png"
+            alt=""
+          />
+        </li>
+        <li>
+          <img style="height: 200px" src="./wall poster/good.png" alt="" />
+        </li>
+        <li>
+          <img style="height: 200px" src="./wall poster/batman.png" alt="" />
+        </li>
+        <li>
+          <img style="height: 200px" src="./wall poster/weekend.png" alt="" />
+        </li>
+        <li><a id="google" href="https://www.google.com/">Google</a></li>
+      </ul>
+    </div>
+  </body>
+  <script>
+    // yea wala method kaam nahi kr raha
+    // document.getElementById("car").onClick = function () {
+    //   alert("car clicked");
+    // };
+    document.getElementById("google").addEventListener(
+      "click",
+      function (e) {
+        if(e.target.tagName==='IMG'){
+            alert("car clicked again !!");
+        // console.log(e.target.parentNode)
+            const removeIt=e.target.parentNode
+            removeIt.remove()
+        }
+        
+      },
+      false
+    );
+    document.getElementById("car").addEventListener(
+      "click",
+      function (e) {
+        if(e.target.tagName==='IMG'){
+            alert("car clicked again !!");
+        // console.log(e.target.parentNode)
+            const removeIt=e.target.parentNode
+            removeIt.remove()
+        }
+        
+      },
+      false
+    );
+
+    //ul pr pta nahi yea kaam kyu nahi kr raha
+    // document.getElementsByClassName("images").addEventListener(
+    //   "click",
+    //   function (e) {
+        
+    //     alert("click on the ul");
+    //     console.log(e)
+    //   },
+    //   false
+    // );
+  </script>
+</html>
